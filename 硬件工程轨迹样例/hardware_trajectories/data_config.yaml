@@ -1,0 +1,12 @@
+# 仅为 LLaMA-Factory 数据相关参数，请合并到已适配昇腾的 SFT 训练配置。
+# 相对路径以启动命令所在目录为准，本例从 hardware_trajectories 目录启动。
+stage: sft
+model_name_or_path: Qwen/Qwen3-32B
+finetuning_type: lora
+dataset_dir: ./data
+dataset: hardware_demo
+template: qwen3
+enable_thinking: false
+train_on_prompt: false
+mask_history: false
+cutoff_len: 4096
